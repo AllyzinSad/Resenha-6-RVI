@@ -49,6 +49,4 @@ A documentação está sendo preparada para uma publicação de código com atri
 
 Documentation is being prepared for a credited source release. No proprietary game files, executable builds or official releases are distributed. The source preview may not build because a BCPack binary table is excluded pending rights verification.
 
-![Logo RVI](docs/rvi-logo.png)
-
-> A logo oficial será adicionada após confirmar o arquivo de imagem correto. / Official logo asset pending confirmation.
+**Identidade visual / Visual identity:** logo oficial RVI branca e roxa será adicionada após confirmar o arquivo aprovado. / Official white-and-purple RVI logo pending asset confirmation.
