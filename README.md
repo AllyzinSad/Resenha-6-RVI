@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/rvi-logo.webp" alt="Resenha VI (RVI) — logo oficial" width="320"></p>
+
 # Resenha VI (RVI) — 0.1.9 experimental
 
 Projeto brasileiro experimental de compatibilidade Xbox-to-PC baseado no [Foxhound](https://github.com/readmet3xt-lab/foxhound). Brazilian experimental compatibility project based on Foxhound. Modified downstream source, not an independent engine or official game port.
