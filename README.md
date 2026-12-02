@@ -31,6 +31,15 @@ Vídeos de gameplay, testes e novidades de desenvolvimento / Gameplay videos, pe
 
 **[Telegram — Resenha VI](https://t.me/+2mLH0k4PHGhmNjUx)**
 
+## Contribuidores e assistência / Contributors and assistance
+
+- **[AllyzinSad](https://github.com/AllyzinSad)** — Criador e mantenedor do Resenha VI; direção técnica, decisões, testes em hardware real e avaliação dos resultados. / Project creator and maintainer; technical direction, decisions, real-hardware testing and results evaluation.
+- **ChatGPT (OpenAI)** — Assistência com IA para estudo e revisão de código, depuração, pesquisa técnica, propostas de alterações e documentação, sob orientação do mantenedor. / AI assistance with code study and review, debugging, technical research, proposed changes and documentation, under the maintainer's direction.
+
+> **Desenvolvimento assistido por IA / AI-assisted development:** ChatGPT não é uma conta colaboradora do GitHub nem substitui os autores humanos do código original. As alterações sugeridas por IA exigem revisão e testes; não devem ser consideradas verificadas apenas por terem sido geradas. / ChatGPT is not a GitHub collaborator account and does not replace the original human authors. AI-suggested changes require review and testing and are not considered verified merely because they were generated.
+
+Os autores e projetos que forneceram a base do código são creditados separadamente abaixo. / Upstream source authors and projects are credited separately below.
+
 ## Créditos e licença / Credits and license
 
 Resenha VI é uma versão derivada experimental baseada no trabalho de terceiros. A maior parte da base de código não foi criada pelo projeto RVI. Créditos essenciais incluem:
@@ -51,4 +60,3 @@ A documentação está sendo preparada para uma publicação de código com atri
 
 Documentation is being prepared for a credited source release. No proprietary game files, executable builds or official releases are distributed. The source preview may not build because a BCPack binary table is excluded pending rights verification.
 
-**Identidade visual / Visual identity:** logo oficial RVI branca e roxa será adicionada após confirmar o arquivo aprovado. / Official white-and-purple RVI logo pending asset confirmation.
