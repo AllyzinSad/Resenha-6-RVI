@@ -1,0 +1,4 @@
+RVI 0.1.9 - primeira etapa CPU
+Motor: cache do ultimo indice em front_spans para escritas consecutivas; evita alocacao de Vec em contadores de refresh; lote configuravel RVI_REFRESH_CHUNK (16,32,64,128), padrao 32. Nao altera a verificacao de paginas ou a ordem de escritas.
+Zero-copy de memoria do jogo permanece bloqueado: os testes isolados nao demonstram propriedade CPU/GPU durante gameplay. Nenhuma nova integracao direta nesta etapa.
+Execute VALIDAR_MOTOR.cmd e TESTAR_CPU.cmd antes de COMPILAR.cmd. Compare mesma cena, perfil e FSR, primeiro campo avancado vazio, depois RVI_REFRESH_CHUNK=64. Preserve cache. Envie logs. Ganhos nao medidos; compilacao Windows pendente.

@@ -1,0 +1,1 @@
+Source preview. Excluded BCPack table pending rights review, binary launcher artwork, and automatic CI workflow pending build review. No game files or logs included. Do not treat this snapshot as a working build.

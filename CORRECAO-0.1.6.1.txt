@@ -1,0 +1,1 @@
+Corrige a divisao de argumentos Rust em caminhos com espacos usando CARGO_ENCODED_RUSTFLAGS. Motor e launcher inalterados. Compilacao Windows ainda nao validada. Execute COMPILAR.cmd.

@@ -1,0 +1,1 @@
+Fase 4B: remocao atomica dos registros de secao e vista sob o mesmo lock; validacao de tamanho, intervalo vazio e overflow. Teste isolado de registros e limites. Nao prova propriedade CPU/GPU nem libera zero-copy. Execute VALIDAR_MOTOR.cmd e TESTAR_CICLO_MEMORIA.cmd. Sem compilacao Windows local.

@@ -1,0 +1,11 @@
+Resenha VI 0.1.8 - perfis experimentais
+Compile COMPILAR.cmd. Use o cache e os saves existentes; nao apague nada.
+No launcher, limpe Avancado e selecione Series S, 30 FPS, geracao de quadros desligada.
+Compare Referencia e CPU equilibrada no mesmo trecho por 3 minutos cada.
+CPU equilibrada: DirectStorage 6 workers, thin 4 threads, prioridades normais.
+Recuperacao de texturas: ativa catchup existente, limitado pela pressao de memoria.
+Para investigar rostos, compare FSR 3 ligado e desligado com o mesmo perfil.
+FSR e opcional; nao conte quadros gerados como FPS real. A 4C removia a flag FSR mesmo quando selecionada no launcher.
+Zero-copy continua desligado. Nao houve mudanca no algoritmo de copias nem correcao comprovada de rostos.
+Traducao parcial do launcher e janela de preparacao. Cache mantido; novo executavel pode exigir revalidacao.
+Envie logs e informe perfil, FSR e FPS. Nao compilado no Windows neste ambiente.

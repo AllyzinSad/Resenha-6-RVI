@@ -1,0 +1,12 @@
+RVI 0.1.7 - 4C - diagnostico em gameplay
+Compile com COMPILAR.cmd. Abra target\resenha-vi-windows-x64\ResenhaVI.exe.
+Selecione Series S/1080p, 30 FPS, Frame Generation desligado, log full.
+Mantenha DLSS e demais configuracoes iguais entre as duas sessoes. Preserve cache e saves.
+A: campo Avancado vazio. Jogue 3-5 minutos e guarde o log.
+B: campo Avancado: RVI_MEMORY_AUDIT=1. Repita o mesmo trecho e guarde o log.
+C opcional, separado: retire o audit e use TEXTURE_CATCHUP=1; compare texturas e FPS.
+Logs em %LOCALAPPDATA%\resenha-vi\logs. Envie os logs e indique A/B/C.
+O modo B conta pedidos candidatos, nao bytes realmente copiados. Nao ativa zero-copy.
+O launcher bloqueia alocacoes experimentais e caminhos diretos, e desliga frame generation.
+Nao use Lossless Scaling externo para medir FPS real. Nao altere os arquivos do jogo.
+Ainda nao compilado neste ambiente; sem promessa de ganho ou correcao visual.

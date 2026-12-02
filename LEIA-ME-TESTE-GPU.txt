@@ -1,0 +1,4 @@
+Teste isolado derivado da fonte 0.1.6.1 enviada, nao da copia 0.1.7 anterior.
+Execute TESTAR_GPU.cmd. O teste seleciona RTX 3060 e nao aceita WARP.
+Reutiliza a sonda existente de memoria e fences sincronas. Nao valida a fila
+assincrona do motor, nem integra zero-copy ao jogo. Nao compilado neste ambiente.
